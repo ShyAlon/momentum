@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Momentum OS icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="220" height="220" rx="52" fill="#0b1830"/>
+  <rect x="24" y="24" width="208" height="208" rx="46" fill="none" stroke="url(#g)" stroke-width="6"/>
+  <path d="M58 165c22-58 40-79 54-62 8 9 15 38 23 38 9 0 14-30 26-63 5-14 18-14 26 0" fill="none" stroke="url(#g)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="58" cy="165" r="9" fill="#9be8ff"/>
+  <circle cx="188" cy="116" r="9" fill="#9be8ff"/>
+</svg>

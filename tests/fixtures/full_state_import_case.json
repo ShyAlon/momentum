@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "settings": {
+    "timezone": "America/New_York",
+    "defaultStepDurationMin": 60,
+    "defaultReminder1": { "minutesBefore": 10, "type": "DISPLAY" },
+    "defaultReminder2": { "minutesBefore": 60, "type": "DISPLAY" },
+    "calendarExport": {
+      "includeDeepLinks": true,
+      "appBaseUrl": "https://your-app-url/"
+    },
+    "loggingLevel": "info"
+  },
+  "projects": [
+    {
+      "id": "proj-writing-001",
+      "createdAt": "2026-02-21T12:00:00.000Z",
+      "updatedAt": "2026-02-21T12:00:00.000Z",
+      "name": "Writing",
+      "type": "writing",
+      "goalText": "Secure representation while increasing publication inevitability through stronger querying, manuscript quality, and Book 2 progress.",
+      "isPrimary": true,
+      "activeMilestoneId": "ms-writing-queries-001"
+    },
+    {
+      "id": "proj-career-001",
+      "createdAt": "2026-02-21T12:05:00.000Z",
+      "updatedAt": "2026-02-21T12:05:00.000Z",
+      "name": "Career",
+      "type": "career",
+      "goalText": "Secure a higher-agency role or income path aligned with writing or meaningful technical leverage.",
+      "isPrimary": false,
+      "activeMilestoneId": "ms-career-surface-001"
+    },
+    {
+      "id": "proj-fitness-001",
+      "createdAt": "2026-02-21T12:10:00.000Z",
+      "updatedAt": "2026-02-21T12:10:00.000Z",
+      "name": "Fitness",
+      "type": "fitness",
+      "goalText": "Improve aerobic base and maintain consistent strength training while managing recovery.",
+      "isPrimary": false,
+      "activeMilestoneId": "ms-fitness-consistency-001"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "ms-writing-queries-001",
+      "createdAt": "2026-02-21T12:00:00.000Z",
+      "updatedAt": "2026-02-21T12:00:00.000Z",
+      "projectId": "proj-writing-001",
+      "title": "Send 30 high-fit queries",
+      "metricType": "count",
+      "targetValue": 30,
+      "currentValue": 10,
+      "status": "active"
+    },
+    {
+      "id": "ms-career-surface-001",
+      "createdAt": "2026-02-21T12:05:00.000Z",
+      "updatedAt": "2026-02-21T12:05:00.000Z",
+      "projectId": "proj-career-001",
+      "title": "Increase opportunity surface (10 exploratory conversations or applications)",
+      "metricType": "count",
+      "targetValue": 10,
+      "currentValue": 0,
+      "status": "active"
+    },
+    {
+      "id": "ms-fitness-consistency-001",
+      "createdAt": "2026-02-21T12:10:00.000Z",
+      "updatedAt": "2026-02-21T12:10:00.000Z",
+      "projectId": "proj-fitness-001",
+      "title": "Complete 12 structured sessions (runs + lifts)",
+      "metricType": "count",
+      "targetValue": 12,
+      "currentValue": 2,
+      "status": "active"
+    }
+  ],
+  "weekPlans": [
+    {
+      "id": "week-2026-02-22-writing",
+      "createdAt": "2026-02-22T00:00:00.000Z",
+      "updatedAt": "2026-02-22T00:00:00.000Z",
+      "weekStart": "2026-02-22",
+      "weekEnd": "2026-02-28",
+      "notes": "Focus on steady query volume and incremental manuscript refinement."
+    },
+    {
+      "id": "week-2026-02-22-career",
+      "createdAt": "2026-02-22T00:00:00.000Z",
+      "updatedAt": "2026-02-22T00:00:00.000Z",
+      "weekStart": "2026-02-22",
+      "weekEnd": "2026-02-28",
+      "notes": "Increase surface area without dramatic moves."
+    },
+    {
+      "id": "week-2026-02-22-fitness",
+      "createdAt": "2026-02-22T00:00:00.000Z",
+      "updatedAt": "2026-02-22T00:00:00.000Z",
+      "weekStart": "2026-02-22",
+      "weekEnd": "2026-02-28",
+      "notes": "Consistency over intensity."
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-writing-queries-001",
+      "createdAt": "2026-02-22T08:00:00.000Z",
+      "updatedAt": "2026-02-22T08:00:00.000Z",
+      "projectId": "proj-writing-001",
+      "milestoneId": "ms-writing-queries-001",
+      "weekStart": "2026-02-22",
+      "title": "Send 5 high-fit query emails",
+      "definitionOfDone": "5 personalized, well-targeted queries sent and logged.",
+      "status": "todo",
+      "scheduledDate": "2026-02-24",
+      "startTime": "09:00",
+      "durationMin": 60,
+      "reminders": [{ "minutesBefore": 10, "type": "DISPLAY" }]
+    },
+    {
+      "id": "step-writing-hook-001",
+      "createdAt": "2026-02-22T08:05:00.000Z",
+      "updatedAt": "2026-02-22T08:05:00.000Z",
+      "projectId": "proj-writing-001",
+      "milestoneId": "ms-writing-queries-001",
+      "weekStart": "2026-02-22",
+      "title": "Rewrite query hook (first 150 words)",
+      "definitionOfDone": "Clear protagonist, conflict, and stakes in first paragraph.",
+      "status": "todo",
+      "scheduledDate": "2026-02-25",
+      "startTime": "21:00",
+      "durationMin": 60,
+      "reminders": [{ "minutesBefore": 10, "type": "DISPLAY" }]
+    },
+    {
+      "id": "step-writing-pages-001",
+      "createdAt": "2026-02-22T08:10:00.000Z",
+      "updatedAt": "2026-02-22T08:10:00.000Z",
+      "projectId": "proj-writing-001",
+      "milestoneId": "ms-writing-queries-001",
+      "weekStart": "2026-02-22",
+      "title": "Revise opening 5 pages (increase tension)",
+      "definitionOfDone": "Opening pages tightened with stronger early stakes.",
+      "status": "todo",
+      "scheduledDate": "2026-02-26",
+      "startTime": "21:00",
+      "durationMin": 90,
+      "reminders": [{ "minutesBefore": 10, "type": "DISPLAY" }]
+    },
+    {
+      "id": "step-writing-book2-001",
+      "createdAt": "2026-02-22T08:15:00.000Z",
+      "updatedAt": "2026-02-22T08:15:00.000Z",
+      "projectId": "proj-writing-001",
+      "milestoneId": "ms-writing-queries-001",
+      "weekStart": "2026-02-22",
+      "title": "Write 1,200 words of Book 2",
+      "definitionOfDone": "At least 1,200 new words drafted.",
+      "status": "todo",
+      "scheduledDate": "2026-02-27",
+      "startTime": "21:00",
+      "durationMin": 60,
+      "reminders": [{ "minutesBefore": 10, "type": "DISPLAY" }]
+    },
+    {
+      "id": "step-career-surface-001",
+      "createdAt": "2026-02-22T08:20:00.000Z",
+      "updatedAt": "2026-02-22T08:20:00.000Z",
+      "projectId": "proj-career-001",
+      "milestoneId": "ms-career-surface-001",
+      "weekStart": "2026-02-22",
+      "title": "Reach out to 3 aligned contacts",
+      "definitionOfDone": "3 meaningful outreach messages sent.",
+      "status": "todo",
+      "scheduledDate": "2026-02-23",
+      "startTime": "20:30",
+      "durationMin": 45,
+      "reminders": [{ "minutesBefore": 10, "type": "DISPLAY" }]
+    },
+    {
+      "id": "step-fitness-run-001",
+      "createdAt": "2026-02-22T08:25:00.000Z",
+      "updatedAt": "2026-02-22T08:25:00.000Z",
+      "projectId": "proj-fitness-001",
+      "milestoneId": "ms-fitness-consistency-001",
+      "weekStart": "2026-02-22",
+      "title": "Zone 2 run (45 minutes)",
+      "definitionOfDone": "45 minutes steady aerobic run completed.",
+      "status": "todo",
+      "scheduledDate": "2026-02-23",
+      "startTime": "06:30",
+      "durationMin": 45,
+      "reminders": [{ "minutesBefore": 10, "type": "DISPLAY" }]
+    }
+  ],
+  "logs": [
+    {
+      "timestamp": "2026-02-21T12:00:00.000Z",
+      "level": "info",
+      "event": "APP_INIT",
+      "payload": { "weekStartDay": "Sunday" },
+      "context": {}
+    }
+  ]
+}
